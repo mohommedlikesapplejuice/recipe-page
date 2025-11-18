@@ -1,0 +1,257 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    /* ========== MAIN NEUTRALS ========== */
+
+    --white: hsl(0, 0%, 100%);
+    /* Used for:
+     - Main recipe card background
+     - Inside the photo card area
+  */
+
+    --stone-100: hsl(30, 54%, 90%);
+    /* Used for:
+     - Full page background (outside the card)
+  */
+
+    --stone-150: hsl(30, 18%, 87%);
+    /* Used for:
+     - Very subtle card shadow / border tone (background contrast)
+     - Line separators (if any)
+  */
+
+    --stone-600: hsl(30, 10%, 34%);
+    /* Used for:
+     - Paragraph text (description under the title)
+     - Ingredient list text
+     - Instructions paragraph text
+     - Nutrition label text (Carbs / Protein / Fat)
+     - Bullet points next to ingredient list
+     - Subtext inside the pink Preparation box
+  */
+
+    --stone-900: hsl(24, 5%, 18%);
+    /* Used for:
+     - Main title “Simple Omelette Recipe”
+     - Section headings: Ingredients, Instructions, Nutrition
+  */
+
+
+    /* ========== ACCENT COLORS ========== */
+
+    --brown-800: hsl(14, 45%, 36%);
+    /* Used for:
+     - Instruction step numbers (1., 2., 3…)
+     - Nutrition values (277kcal, 0g, 20g, 22g)
+  */
+
+    --rose-800: hsl(332, 51%, 32%);
+    /* Used for:
+     - Bold labels inside the pink box (Total, Preparation, Cooking)
+  */
+
+    --rose-50: hsl(330, 100%, 98%);
+    /* Used for:
+     - Background of the Preparation Time info box
+  */
+
+
+    /* ========== OPTIONAL SHADOWS ========== */
+    --shadow-color: hsla(30, 10%, 34%, 0.15);
+    /* Used for:
+     - Soft drop shadow around main card container
+  */
+}
+
+
+body {
+    background-color: var(--stone-100);
+    font-family: 'outfit', sans-serif;
+    overflow-x: hidden;
+}
+
+.container {
+    width: 23.438rem;
+    height: auto;
+    margin: 0 auto;
+    background-color: var(--white);
+    min-width: 375px;
+
+}
+
+
+img {
+    width: 100%;
+}
+
+.card {
+    width: 19.438rem;
+    margin-right: 30px;
+    margin-left: 30px;
+
+}
+
+.card h1 {
+    font-family: 'Young serif', Sans-serif;
+    font-weight: 400;
+}
+
+.recipe {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    color: var(--stone-900);
+}
+
+.recipe-info {
+    color: var(--stone-600);
+    padding-bottom: 1.25rem;
+    font-weight: 400;
+}
+
+.recipe-prep {
+    border-radius: 0.625rem;
+    background-color: var(--rose-50);
+    width: 19.375rem;
+    height: 12.063rem;
+    margin: 0 auto;
+    padding-bottom: 14rem;
+}
+
+.recipe-prep h3 {
+    padding: 20px 25px;
+    color: var(--rose-800);
+
+}
+
+.prep li {
+    margin-left: 1.875rem;
+    padding-bottom: 18px;
+    font-weight: 400;
+    color: var(--stone-600);
+    text-indent: 1em;
+}
+
+.prep li span {
+    font-weight: 600;
+    color: var(--rose-800);
+}
+
+.prep li::marker {
+    color: var(--rose-800);
+    /* This changes the bullet color only */
+}
+
+.ingredients, .instructions, .nutrition{
+    padding-top: 2.188rem;
+    padding-bottom: 1.875rem;
+    color: var(--brown-800);
+}
+
+
+
+.ingredients-list-bought{
+    margin-left: 1.75em;
+}
+.ingredients-list-bought li{
+    padding-bottom: 0.875rem;
+    text-indent: 1em;
+    color: var(--stone-600);
+    font-weight: 400;
+}
+
+.ingredients-list-bought li::marker {
+    color: var(--rose-800);
+    /* This changes the bullet color only */
+}
+
+.instructions-to-cook ol{
+    margin-left: 1.75em;
+}
+.instructions-to-cook ol li{
+    color: var(--stone-600);
+    padding-left: 1em;
+    padding-bottom: 1em;
+}
+
+.instructions-to-cook span{
+    font-weight: 600;
+        color: var(--stone-900);
+ 
+
+}
+.instructions-to-cook li::marker {
+    color: var(--brown-800);
+    font-weight: 600;
+    /* This changes the bullet color only */
+}
+
+hr{
+   
+    border: 1px solid var(--stone-150);
+    margin-top: 2.25rem;
+}
+
+.nutritional{
+    margin-bottom: 1em;
+    color: var(--stone-600);
+}
+
+.values p{
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1.75px solid var(--stone-150);
+    padding-bottom: 1em;
+    padding-top: 1em;
+    color: var(--stone-600);
+}
+
+.values span{
+    color: var(--brown-800);
+    font-weight: 600;
+}
+
+#bottom{
+    border: none;
+}
+@media (min-width:768px) {
+    .container{
+        width: 52.431vw;
+        margin-top: 20vh;
+        margin-bottom: 20vh;
+        border-radius: 10px;
+        
+    }
+    .container img{
+        padding: 1.75rem;
+        border-radius: 40px;   
+     }
+
+     .card{
+        width: 46.042vw;
+        max-width: 755px;
+     }
+     .recipe-prep{
+        width: 44.792vw;
+        height: 12vh;
+     }
+
+     br{
+        display: none;
+     }
+
+     .space{
+        display: none;
+     }
+
+     .values span{
+        padding-right: 246px;
+     }
+
+     #bottom{
+        padding-bottom: 2.5em;
+     }
+}
